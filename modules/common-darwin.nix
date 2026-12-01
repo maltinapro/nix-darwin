@@ -36,6 +36,9 @@
         trusted = true;
       }
     ];
-    casks = [ "xykong/tap/flux-markdown" ];
+    casks = [
+      "xykong/tap/flux-markdown"
+      "inkscape"
+    ];
   };
 }
