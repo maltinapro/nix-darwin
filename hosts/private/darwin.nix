@@ -20,6 +20,9 @@
       cleanup    = "zap";
       extraFlags = [ "--force" ];
     };
+    brews = [
+      "jq"
+    ];
     casks = [
       "signal"
       "docker-desktop" # includes docker CLI and docker compose
